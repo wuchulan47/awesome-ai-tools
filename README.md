@@ -203,6 +203,8 @@
 - [🔊 Voice RAG Agent (OpenAI SDK)](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/voice_ai_agents/voice_rag_openaisdk/) — 基于 OpenAI SDK 的语音驱动检索增强生成代理（语音问答与检索）
 - [VibeVoice](https://github.com/microsoft/VibeVoice) — 文本生成多说话人对话音频（如播客）（多说话人语音生成）
 - [ChatTTS](https://github.com/2noise/ChatTTS) — 最接近真人语音的开源 TTS 系统（高保真语音合成）
+- [AudioSmith](https://github.com/hehehai/AudioSmith) — 开源免费（AGPL-3.0）的 macOS Apple Silicon (MLX) 本地语音工作室与内置 MCP Server，支持文本转语音、声音克隆、多角色故事、有声书、配音与转写（[官网](https://actnow.dev/audiosmith)）
+- [VoxtMini](https://github.com/hehehai/VoxtMini) — 开源免费（Apache-2.0）的 macOS 本地语音输入工具，基于端侧语音与大模型在任意应用光标处直接完成转写、翻译与改写（[官网](https://actnow.dev/voxtmini)）
 
 ### 🧠 **带记忆的 LLM 应用**
 
