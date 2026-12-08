@@ -93,6 +93,7 @@
 - [🐙 GitHub MCP Agent](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/github_mcp_agent/) — 基于 MCP 协议的 GitHub 集成 AI 代理（代码仓库交互集成）
 - [📑 Notion MCP Agent](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/notion_mcp_agent) — 基于 MCP 协议的 Notion 集成 AI 代理（笔记工具交互集成）
 - [🌍 AI Travel Planner MCP Agent](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/ai_travel_planner_mcp_agent_team) — 基于 MCP 协议的旅行规划代理团队（旅行工具集成协同）
+- **[IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp)** - MIT 开源 AI Agent 预付消费 MCP 服务器（无密钥托管文档 `https://imbawallet.com/mcp/docs` + Ed25519 预付消费 `https://imbawallet.com/mcp/spend`）与 OpenAPI 3.0.3，支持虚拟 Visa/Mastercard 卡、150+ 国家旅游 eSIM 与 20,000+ 数字礼品卡，零加密提现端点。
 
 ### 📚 **知识管理与数据分析**
 
