@@ -233,6 +233,7 @@
 ### 🧱 **开发框架与 SDK**
 
 - [litellm](https://github.com/BerriAI/litellm) — 统一调用 100+ LLM API 的代理与 SDK（LLM 调用统一接口）
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) — MIT 协议的开源自托管 AI API 网关 / Token 中转站系统（Go + React），兼容 OpenAI 与 Anthropic，支持多上游密钥池故障转移、预付用量计费和 RPM/TPM 限流（AI API 网关）
 - [supervision](https://github.com/roboflow/supervision) — 可复用的计算机视觉工具库（视觉检测与标注）
 - [Google ADK Crash Course](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/ai_agent_framework_crash_course/google_adk_crash_course/) — Google AI 代理开发工具包（ADK）速成教程（AI 代理框架学习）
 - [OpenAI Agents SDK Crash Course](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/ai_agent_framework_crash_course/openai_sdk_crash_course/) — OpenAI Agents SDK 速成教程（AI 代理框架学习）
