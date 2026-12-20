@@ -85,6 +85,7 @@
 ### 🧩 **模型上下文协议（MCP）生态**
 
 - [GitMCP](https://gitmcp.io/) — 将GitHub项目转换为LLM可访问的文档中心（文档接入与AI集成）
+- [ReMynd MCP](https://github.com/move37-com/remynd-mcp) — MIT 许可的 MCP 服务器，将 Claude Code、Codex 及各类 MCP 智能体连接到 ReMynd 在本地记录的屏幕历史（屏幕记忆与上下文）
 - [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) — 将AI代理与Windows系统集成，实现文件和应用控制（系统级代理桥接）
 - [mcp-chrome](https://github.com/hangwin/mcp-chrome) — 让Claude等AI直接控制浏览器的MCP服务器（浏览器自动化）
 - [servers](https://github.com/modelcontextprotocol/servers) — MCP官方参考实现集合（协议标准与服务端实现）
