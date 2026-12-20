@@ -93,6 +93,7 @@
 - [🐙 GitHub MCP Agent](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/github_mcp_agent/) — 基于 MCP 协议的 GitHub 集成 AI 代理（代码仓库交互集成）
 - [📑 Notion MCP Agent](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/notion_mcp_agent) — 基于 MCP 协议的 Notion 集成 AI 代理（笔记工具交互集成）
 - [🌍 AI Travel Planner MCP Agent](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/mcp_ai_agents/ai_travel_planner_mcp_agent_team) — 基于 MCP 协议的旅行规划代理团队（旅行工具集成协同）
+- [traxy](https://github.com/traxy-ai/traxy-plugin) - 面向 B2B 团队的 AI GTM 引擎与 MIT 开源插件，提供托管 Streamable HTTP MCP 服务器（`https://api.traxy.ai/api/v1/mcp`，支持 OAuth），帮助智能体查找 B2B 潜在客户、执行 ICP 客群筛选及 LinkedIn 与邮件外联（B2B 线索获取与外联 MCP）
 
 ### 📚 **知识管理与数据分析**
 
