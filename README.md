@@ -230,6 +230,8 @@
 - [Gemma 3 Fine-tuning](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_llm_apps/llm_finetuning_tutorials/gemma3_finetuning/) — Google Gemma 3 模型微调教程与实现（大模型微调教学）
 - [Llama 3.2 Fine-tuning](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_llm_apps/llm_finetuning_tutorials/llama3.2_finetuning/) — Meta Llama 3.2 模型微调教程与实现（大模型微调教学）
 
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) — 开源导师 Skill，通过权限表控制操作，提供来源引用学习路径和脚本化行为评测；新资料生成需 API Key。
 ### 🧱 **开发框架与 SDK**
 
 - [litellm](https://github.com/BerriAI/litellm) — 统一调用 100+ LLM API 的代理与 SDK（LLM 调用统一接口）
