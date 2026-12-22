@@ -71,6 +71,7 @@
 ### 🎬 **视频生成与多媒体创作**
 
 - [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) — 一键AI生成高清短视频，从主题到文案、素材、字幕、配乐全自动合成（短视频自动生成）
+- [MakeAIVideo](https://makeaivideo.ai) — 浏览器端 AI 文生视频与图生视频平台，快速生成营销短视频与产品演示（AI 视频生成）
 - [SkyReels-V1](https://github.com/SkyworkAI/SkyReels-V1) — 以人为本的视频基础模型，生成高质量视频且推理高效（视频生成模型）
 - [Cap](https://github.com/CapSoftware/Cap) — Loom 的开源替代品，用于录制、编辑和分享视频（视频录制与通讯）
 - [ttt-video-dit](https://github.com/test-time-training/ttt-video-dit) — 测试时间训练视频生成模型的 PyTorch 实现（视频生成研究模型）
