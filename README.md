@@ -85,6 +85,7 @@
 ### 🧩 **模型上下文协议（MCP）生态**
 
 - [GitMCP](https://gitmcp.io/) — 将GitHub项目转换为LLM可访问的文档中心（文档接入与AI集成）
+- [IPtorch Patent Search MCP](https://iptorch.com/free-patent-search-connector) - Free public remote MCP server (`https://iptorch.com/mcp/open`, no API key) for US (1976+) and EP (1978+) mechanical patent prior-art search, full-text inspection, and patent family lookup.
 - [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) — 将AI代理与Windows系统集成，实现文件和应用控制（系统级代理桥接）
 - [mcp-chrome](https://github.com/hangwin/mcp-chrome) — 让Claude等AI直接控制浏览器的MCP服务器（浏览器自动化）
 - [servers](https://github.com/modelcontextprotocol/servers) — MCP官方参考实现集合（协议标准与服务端实现）
